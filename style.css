@@ -1,0 +1,10 @@
+h1{
+    color: brown;
+    text-decoration: underline;
+}
+
+button{
+    background-color: rgb(255, 140, 0);
+    color: white;
+    border-radius: 5px;
+}
